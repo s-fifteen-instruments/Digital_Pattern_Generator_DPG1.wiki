@@ -179,7 +179,7 @@ This is an internal RAM bank, organized in 512x64 bits for the table replay, and
 ====Simple repetitive sequence====
 Desired pattern (time axis is not to scale):
 
-[[Image:PattgenV2_demopattern1.png|640px]]
+[[Image:800px-PattgenV2_demopattern1.png]]
 
 Code to send to card, assuming a standard clock frequency of 100MHz:
 
