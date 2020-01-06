@@ -175,7 +175,7 @@ This is an internal RAM bank, organized in 512x64 bits for the table replay, and
 |-
 |}
 
-====Sample WORDW Script====
+===Sample WORDW Script===
 ====Simple repetitive sequence====
 Desired pattern (time axis is not to scale):
 
